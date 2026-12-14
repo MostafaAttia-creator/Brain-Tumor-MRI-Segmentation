@@ -13,15 +13,15 @@ Deep learning system for automatic brain tumor segmentation from MRI images usin
 
 ## 📊 Training Results
 
-Trained for **50 epochs** using **U-Net++ (ResNet50)** with combined **Dice (70%) + Focal (30%) Loss**:
+Trained with **U-Net++ (ResNet50)** using combined **Dice (70%) + Focal (30%) Loss** (Early Stopping at Epoch 23):
 
 | Metric | Value |
 | :--- | :---: |
 | **Architecture** | `U-Net++` (`ResNet50` encoder) |
-| **Epochs** | `50` |
-| **Initial Loss (Epoch 1)** | `0.1850` |
-| **Best Loss (Epoch 49)** | `0.0566` |
-| **Final Loss (Epoch 50)** | `0.0569` |
+| **Best Dice Score** | `89.01%` (`0.8901` @ Epoch 19) |
+| **Best IoU Score** | `80.19%` (`0.8019` @ Epoch 19) |
+| **Best Val Loss** | `0.1020` (@ Epoch 16) |
+| **Best Train Loss** | `0.0653` (@ Epoch 20) |
 
 ---
 
